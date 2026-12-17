@@ -1,7 +1,7 @@
 services:
   atuin:
     restart: always
-    image: ghcr.io/atuinsh/atuin:18.24.4
+    image: ghcr.io/atuinsh/atuin:18.28.0
     command: start
     volumes:
       - "./config:/config"
